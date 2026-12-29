@@ -75,7 +75,7 @@ Results showed the model performs well, particularly for younger age groups (16�
 
 ## 👥 Authors
 
-- **Davin Williem** – [GitHub](https://github.com/Vinonyx)  
+- **Davin Williem** – [GitHub](https://github.com/davin-williem)  
 - **Rio Fitra Mutaqin**
 
 Supervised by:  
