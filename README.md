@@ -50,7 +50,7 @@ This deep learning project was developed as a final assignment for the Deep Lear
 - Convert `Date` to datetime
 - Handle missing values (linear interpolation)
 - Normalize features using `MinMaxScaler`
-- Create sliding window (e.g., 6 months input → 1-month output)
+- Create sliding window (12 months input → 1-month output)
 - Split into 80% train and 20% test (chronologically)
 
 ---
